@@ -1,0 +1,11 @@
+label,model,device,half,imgsz,n_images,ms_per_img,fps,map50,map50_95
+s_fp32_gpu,weights/yolov8s_baseline.pt,0,False,640,200,7.06,141.6,0.791,0.541
+s_fp16_gpu,weights/yolov8s_baseline.pt,0,True,640,200,7.49,133.5,0.792,0.540
+s_fp32_cpu,weights/yolov8s_baseline.pt,cpu,False,640,200,42.80,23.4,0.791,0.542
+n_fp32_gpu,weights/yolov8n_baseline.pt,0,False,640,200,7.17,139.5,0.750,0.504
+n_fp32_cpu,weights/yolov8n_baseline.pt,cpu,False,640,200,20.90,47.9,0.750,0.505
+s_onnx_fp32_cpu,weights/yolov8s_baseline.onnx,cpu,False,640,200,61.62,16.2,0.793,0.543
+s_onnx_int8_cpu,weights/yolov8s_int8.onnx,cpu,False,640,200,52.59,19.0,0.000,0.000
+s_onnx_int8_cpu_v2,weights/yolov8s_int8.onnx,cpu,False,640,200,59.69,16.8,0.782,0.528
+s_pruned30_gpu,weights/yolov8s_pruned30.pt,0,False,640,200,7.47,133.8,0.790,0.541
+s_pruned30_cpu,weights/yolov8s_pruned30.pt,cpu,False,640,200,44.75,22.3,0.790,0.541

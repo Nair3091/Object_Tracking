@@ -1,0 +1,7 @@
+path: /home/fatweeb/Eric_Robotics/data/merged
+train: images/train
+val: images/val
+names:
+  0: cone
+  1: barrier
+  2: stop_sign

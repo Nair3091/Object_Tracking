@@ -1,0 +1,15 @@
+Auto-selected n008-2018-09-18-14-18-33-0400 / CAM_FRONT (7 detections in its first frame)
+pair 00: gap 0.50s | cones 7 -> 5 | tracked 4 | matched 4 (IoU>=0.3) | mean flow 50.5px
+pair 01: gap 0.50s | cones 5 -> 3 | tracked 2 | matched 1 (IoU>=0.3) | mean flow 55.5px
+pair 02: gap 0.50s | cones 3 -> 5 | tracked 2 | matched 2 (IoU>=0.3) | mean flow 86.2px
+pair 03: gap 0.50s | cones 5 -> 4 | tracked 5 | matched 2 (IoU>=0.3) | mean flow 53.0px
+pair 04: gap 0.50s | cones 4 -> 2 | tracked 1 | matched 1 (IoU>=0.3) | mean flow 101.9px
+pair 05: gap 0.50s | cones 3 -> 7 | tracked 3 | matched 3 (IoU>=0.3) | mean flow 21.4px
+pair 06: gap 0.50s | cones 7 -> 6 | tracked 5 | matched 5 (IoU>=0.3) | mean flow 13.0px
+pair 07: gap 0.50s | cones 6 -> 3 | tracked 6 | matched 3 (IoU>=0.3) | mean flow 15.3px
+pair 08: gap 0.50s | cones 3 -> 3 | tracked 2 | matched 2 (IoU>=0.3) | mean flow 36.0px
+pair 09: gap 0.50s | cones 3 -> 5 | tracked 1 | matched 1 (IoU>=0.3) | mean flow 45.7px
+
+Totals over 10 pairs: 46 cones in first frames, 31 tracked, 24 matched
+Matched / tracked = 24/31 = 77% | median IoU of matches = 0.73 | median flow = 28.5px
+Images saved to results/optical_flow

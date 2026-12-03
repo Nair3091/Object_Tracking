@@ -1,0 +1,15 @@
+eric/
+.venv/
+nuimages-*/
+*.tgz
+data/
+runs/
+weights/
+*.pt
+*.onnx
+__pycache__/
+README 1.cd
+results/annotated*/
+results/nu_samples/
+results/compare_*/
+results/label_check/
